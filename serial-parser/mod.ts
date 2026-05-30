@@ -1,0 +1,10 @@
+export { SerialConnection } from './SerialConnection.ts';
+export type { SerialConnectionOptions } from './SerialConnection.ts';
+export { ProtocolParser } from './protocolParser.ts';
+export { calculateCRC16, verifyCRC16 } from './crc16.ts';
+export { detectSerialSupport, getConnectionTypeLabel, getBrowserRecommendation } from './SerialAdapter.ts';
+export type { SerialAdapter, SerialAdapterOptions, ConnectionType } from './SerialAdapter.ts';
+export { UsbCdcConnection } from './UsbCdcConnection.ts';
+export { BUILTIN_PROTOCOLS, calculateChecksum8, calculateCRC16ForProtocol } from './ProtocolConfig.ts';
+export type { ProtocolDefinition, CrcType } from './ProtocolConfig.ts';
+export type { MachineData } from '../config/protocol.ts';

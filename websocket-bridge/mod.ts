@@ -1,0 +1,10 @@
+export { WebSocketBridge } from './WebSocketBridge.ts';
+export { WebSocketClient, WsConnectionState } from './WebSocketClient.ts';
+export type { WebSocketClientConfig } from './WebSocketClient.ts';
+export { AnomalyDetector } from './AnomalyDetector.ts';
+export { DynamicThreshold } from './DynamicThreshold.ts';
+export type { Alert, AnomalyDetectorConfig } from './AnomalyDetector.ts';
+export type { MaterialType, ThresholdProfile, DynamicThresholdConfig } from './DynamicThreshold.ts';
+export { EmailNotifier } from './EmailNotifier.ts';
+export type { EmailConfig } from './EmailNotifier.ts';
+export type { MachineData } from '../config/protocol.ts';

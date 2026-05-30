@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-env --allow-read --allow-write server.ts",
+    "dev": "deno run --watch --allow-net --allow-env --allow-read --allow-write server.ts",
+    "test-simulator": "deno run --allow-net tools/simulator.ts"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["dom", "dom.iterable", "dom.asynciterable", "deno.ns"]
+  },
+  "imports": {
+    "https://deno.land/x/oak@v12.6.1/": "https://deno.land/x/oak@v12.6.1/",
+    "https://deno.land/x/cors@v1.2.2/": "https://deno.land/x/cors@v1.2.2/"
+  }
+}
